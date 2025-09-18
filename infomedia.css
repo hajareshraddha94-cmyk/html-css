@@ -1,0 +1,135 @@
+.main {
+    background-color: antiquewhite;
+    height: 100%;
+    width: 100%;
+}
+.leftbox {
+    width: 29.5%;
+    float: left;
+    background-color: #fffff9;
+    height: auto;
+    margin-top: 15px;
+    border-right: 5px solid black;
+    border-left: 4px solid black;
+    border-radius: 5px;
+    border-bottom: black;
+}
+.profile-image {
+    margin-left: 100px;
+    margin-top: 50px;
+    padding-bottom: 20px;
+}
+.sub {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-top: 2px solid rgb(172, 170, 170);
+    padding-left: 2px;
+}
+.main-title {
+    padding: 2px;
+    background-color: black;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 25px;
+}
+.divider {
+    width: 60%;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    justify-items: right;
+    margin-left: 490px;
+}
+.logo {
+    height: 5px;
+    width: 0px;
+    padding: 2px;
+}
+.info {
+    padding-left: 40%;
+    align-items: center;
+}
+.article {
+    background-color: rgb(212, 211, 209);
+    text-align: center;
+    font-weight: bold;
+    padding: 2px;
+    width: 70%;
+    height: auto;
+    margin-left: 373px;
+    margin-top: 25px;
+}
+.kalam {
+    background-color: rgb(11, 8, 1);
+    text-align: left;
+    font-weight: bold;
+    padding-left: 40px;
+    width: 67.2%;
+    height: auto;
+    margin-left: 373px;
+    color: white;
+    text-decoration: underline;
+    padding-bottom: 6px;
+    padding-top: 6px;
+}
+.content {
+    background-color: rgb(254, 252, 252);
+    text-align: left;
+    padding-left: 10px;
+    width: 69.6%;
+    height: auto;
+    margin-left: 373px;
+    font-size: 75%;
+    padding-top: 12px;
+    padding-bottom: 60px;
+}
+.highlight{
+    background-color: yellow;
+}
+.edu {
+    background-color: rgb(18, 17, 16);
+    text-align: left;
+    font-weight: bold;
+    padding-left: 40px;
+    width: 67.2%;
+    height: auto;
+    margin-left: 373px;
+    color:white;
+    text-decoration: underline;
+    padding-bottom: 6px;
+    padding-top: 6px;
+}
+.intro {
+    background-color: rgb(252, 253, 254);
+    text-align: left;
+    padding-left: 10px;
+    width: 69.6%;
+    height: auto;
+    margin-left: 373px;
+    font-size: 75%;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.bigcontainer {
+    background-color: rgb(201, 196, 197);
+    width: 99%;
+    height: 5%;
+    padding-right: 20px;
+    padding-top: 40px;
+    padding-bottom: 2px;
+}
+.book {
+    background-color: rgb(11, 8, 1);
+    text-align: center;
+    font-weight: bold;
+    width: 99.5%;
+    height: auto;
+    color: white;
+    padding-bottom: 7px;
+    padding-top: 7px;
+    font-size: large;
+}
+.books {
+    margin: 20px;
+}
